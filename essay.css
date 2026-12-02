@@ -105,9 +105,10 @@ body {
   margin-top: -0.2em;
 }
 
-/* ===========================
-   Support / Amazon Section
-=========================== */
+
+/* ===================================
+   Support / Amazon & Travel Section
+=================================== */
 
 .support-section {
   font-size: 0.8em;
@@ -117,6 +118,10 @@ body {
 
 .support-section p {
   margin: 0.5em 0;
+}
+
+.travel-links {
+  text-align: center;
 }
 
 /* ===========================
